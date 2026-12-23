@@ -14,14 +14,13 @@ A Windows desktop application for planning crypto trades, calculating position s
 
 Use the executable, not GitHub's automatically generated Source code ZIP/TAR downloads. This repository currently distributes the Windows application and documentation; it does not contain the application source code.
 
-## Current release: v0.0.3
+## Current release v0.0.4
 
-- Simplified Home and Guided/Advanced navigation.
-- Named risk presets with four decimal places, saved defaults and customizable result cards.
-- Estimated open risk and proposed-trade rule checks within supported account coverage.
-- Trade signals, portfolio analysis, lending monitoring and journal tools.
-- Before/after historical journal chart reconstruction with indicator and display controls.
-- Experimental Hyperliquid TESTNET signing preview; real-money execution is disabled.
+- Run up to three background scans across Hyperliquid, Aster and Contango. Review progress by market and resume interrupted scans.
+- See open positions even when fill history is incomplete. A protected subtotal shows only the portion with a stop estimate.
+- Set a default wallet per platform and review stop distance and leverage under Results.
+- Compare wallet performance on matching dates and review benchmark ratios.
+- Save a TradingView webhook in your browser and copy it separately from signal JSON.
 
 See [feature coverage and limitations](FEATURE_UPDATES.md).
 
@@ -29,14 +28,14 @@ See [feature coverage and limitations](FEATURE_UPDATES.md).
 
 Replacing the executable preserves your existing local settings. Saved Telegram IDs and wallets can therefore reappear on your own computer; they are not bundled in the download. App data is stored under `%LOCALAPPDATA%\HyperliquidPositionCalculator\data`.
 
-Users already on version 0.0.3 must download this updated build manually: the version-based update checker cannot distinguish two builds sharing the same version. Update checking also requires the correct repository to be configured in Settings: `therealcoreycrypo/cryptotradingtoolkit`.
+For update checks, use `therealcoreycrypo/cryptotradingtoolkit` in Settings. If you already have a preview labeled 0.0.4 or higher, download this release manually.
 
-## Verify v0.0.3
+## Verify v0.0.4
 
 SHA-256 of the published CryptoTradingToolkit.exe:
 
 ```text
-3f41955b0565d99e843a94727c519d84d41d6da2010c61efc713b77fbb896367
+37e1cacda9cc4b9c6341b49d797bd9d1ff231f469e526e7f04d9a007d727e76b
 ```
 
 This is an early, unsigned Windows release. Windows may display a security warning. Do not disable security software; verify the download source and checksum before deciding whether to run it.
