@@ -1,4 +1,4 @@
-# Crypto Trading Toolkit
+# Crypto Capital Toolkit
 
 A Windows desktop application for planning crypto trades, calculating position size and risk, analyzing portfolios, creating trade signals, and evaluating liquidity positions.
 
@@ -8,19 +8,18 @@ A Windows desktop application for planning crypto trades, calculating position s
 
 [Release notes and all downloads](https://github.com/therealcoreycrypo/cryptotradingtoolkit/releases/latest)
 
-1. Download **CryptoTradingToolkit.exe** from the release Assets.
+1. Download **CryptoTradingToolkit.exe** from the release Assets. We kept the original filename so existing download links continue to work.
 2. Close any running older version, then open the downloaded executable.
 3. The local app opens in your browser. No separate Python installation is required.
 
 Use the executable, not GitHub's automatically generated Source code ZIP/TAR downloads. This repository currently distributes the Windows application and documentation; it does not contain the application source code.
 
-## Current release v0.0.4
+## Current release v0.0.7
 
-- Run up to three background scans across Hyperliquid, Aster and Contango. Review progress by market and resume interrupted scans.
-- See open positions even when fill history is incomplete. A protected subtotal shows only the portion with a stop estimate.
-- Set a default wallet per platform and review stop distance and leverage under Results.
-- Compare wallet performance on matching dates and review benchmark ratios.
-- Save a TradingView webhook in your browser and copy it separately from signal JSON.
+- The Position Size Calculator puts Open Risk on the right. Select **See More** to check stop coverage and any liquidation estimates.
+- Save a risk preset and input preference. Expand **Risk** to adjust funding and fees. Choose hourly or daily funding beside **Results**.
+- Display position size in USDC, asset units or both. Click result cards to copy values. Aster prices follow the selected market's tick size when available.
+- Telegram chat IDs are masked. Reopening the Windows app reconnects to the active session.
 
 See [feature coverage and limitations](FEATURE_UPDATES.md).
 
@@ -28,17 +27,17 @@ See [feature coverage and limitations](FEATURE_UPDATES.md).
 
 Replacing the executable preserves your existing local settings. Saved Telegram IDs and wallets can therefore reappear on your own computer; they are not bundled in the download. App data is stored under `%LOCALAPPDATA%\HyperliquidPositionCalculator\data`.
 
-For update checks, use `therealcoreycrypo/cryptotradingtoolkit` in Settings. If you already have a preview labeled 0.0.4 or higher, download this release manually.
+For update checks, use `therealcoreycrypo/cryptotradingtoolkit` in Settings. If you already have a preview labeled 0.0.7 or higher, download this release manually.
 
-## Verify v0.0.4
+## Verify v0.0.7
 
 SHA-256 of the published CryptoTradingToolkit.exe:
 
 ```text
-37e1cacda9cc4b9c6341b49d797bd9d1ff231f469e526e7f04d9a007d727e76b
+7b378588d538b9630d8b6981d9439abd8ac7a5096e4fa0016787f606a329fcbc
 ```
 
-This is an early, unsigned Windows release. Windows may display a security warning. Do not disable security software; verify the download source and checksum before deciding whether to run it.
+This is an early, unsigned Windows release. Windows may display a security warning. Do not disable security software. Verify the download source and checksum before deciding whether to run it.
 
 ## Important
 

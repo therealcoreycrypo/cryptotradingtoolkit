@@ -1,6 +1,10 @@
-# Feature coverage — v0.0.4
+# Feature coverage — v0.0.7
 
 ## Calculator and risk
+
+The **Open Risk** card shows estimated net risk as a percentage and an amount. Negative values in green indicate an estimated gain at the modeled stops. Positive values in red indicate an estimated loss. Risk limits ignore projected gains when calculating available risk.
+
+For uncovered Hyperliquid default perpetual positions, the app can add a separate estimate based on the distance from entry to the exchange liquidation price for the uncovered quantity only. This portion excludes fees, funding and slippage. Cross-margin liquidation prices can change, and summed scenarios may exceed equity. Missing order data stays unknown. Liquidation estimates never satisfy stop protection requirements.
 
 Named risk presets support four decimal places. Default wallets and order types are platform-specific. Open-risk monitoring aggregates selected saved accounts. Direct readers cover supported Hyperliquid default perpetuals, Aster Pro one-way USDT perpetuals, and GMX V2 isolated positions on supported networks. Other platforms require compatible local snapshot feeds. Missing or unprotected quantities cannot produce a passing total-risk check. Same-market additions require combined stop allocation. Estimates exclude unknown future funding and slippage; they are not guarantees.
 
@@ -26,7 +30,7 @@ Hyperliquid wallet signing is an experimental TESTNET preview. Mainnet execution
 
 ## Signal webhooks
 
-In **Signal → Telegram destination**, save an HTTPS webhook URL on a trusted browser. The URL is stored in plain text in that browser profile and is excluded from the JSON payload. Use **Forget** to clear it.
+The chat ID is masked on screen and included in the copied TradingView JSON. In **Signal → Telegram destination**, save an HTTPS webhook URL on a trusted browser. The URL is stored in plain text in that browser profile and is excluded from the JSON payload. Use **Forget** to clear it.
 
 ## Privacy
 
