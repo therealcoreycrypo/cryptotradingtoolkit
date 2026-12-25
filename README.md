@@ -14,7 +14,11 @@ A Windows desktop application for planning crypto trades, calculating position s
 
 Use the executable, not GitHub's automatically generated Source code ZIP/TAR downloads. This repository currently distributes the Windows application and documentation; it does not contain the application source code.
 
-## Current release v0.0.7
+## Current release v0.0.8
+
+- See up to two lower-cost alternatives automatically inside both funding and opening fee cards. Open the full comparison to see up to three alternatives or change the holding period.
+- Explore Lighter, GRVT, Nado and BULK in the calculator, Filter Test, portfolio valuation and journal pricing.
+- Build Potential Position signals with optional oscillator and price presets.
 
 - The Position Size Calculator puts Open Risk on the right. Select **See More** to check stop coverage and any liquidation estimates.
 - Save a risk preset and input preference. Expand **Risk** to adjust funding and fees. Choose hourly or daily funding beside **Results**.
@@ -27,14 +31,14 @@ See [feature coverage and limitations](FEATURE_UPDATES.md).
 
 Replacing the executable preserves your existing local settings. Saved Telegram IDs and wallets can therefore reappear on your own computer; they are not bundled in the download. App data is stored under `%LOCALAPPDATA%\HyperliquidPositionCalculator\data`.
 
-For update checks, use `therealcoreycrypo/cryptotradingtoolkit` in Settings. If you already have a preview labeled 0.0.7 or higher, download this release manually.
+For update checks, use `therealcoreycrypo/cryptotradingtoolkit` in Settings. If you already have a preview labeled 0.0.8 or higher, download this release manually.
 
-## Verify v0.0.7
+## Verify v0.0.8
 
 SHA-256 of the published CryptoTradingToolkit.exe:
 
 ```text
-7b378588d538b9630d8b6981d9439abd8ac7a5096e4fa0016787f606a329fcbc
+6f7a53b09e790781f2fee2c5c7f567d6a8f8a7c3583ee9d71aa5fcd7d3f0ec8e
 ```
 
 This is an early, unsigned Windows release. Windows may display a security warning. Do not disable security software. Verify the download source and checksum before deciding whether to run it.
