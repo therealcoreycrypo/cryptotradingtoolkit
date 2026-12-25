@@ -1,4 +1,14 @@
-# Feature coverage — v0.0.7
+# Feature coverage — v0.0.8
+
+## Cost comparisons and market data
+
+With matched live funding, the calculator ranks alternative markets for the same symbol by estimated opening fees plus funding for the chosen direction and dollar size. The default holding period is 24 hours. Use **Show full fee and funding comparison** to change it. The four cards show the same two alternatives when available. Red indicates payments, green indicates credits and gray indicates zero. Individual components can cost more even if the total is lower.
+
+Alternative quotes use standard rate assumptions. USD, USDC and USDT are treated at parity. Verify market identity and fees before use. Funding changes, spreads, slippage, execution limits and exit costs can change the outcome. Referral links do not affect rankings.
+
+Lighter, GRVT, Nado and BULK met the $15 million normalized 24-hour volume threshold in the December 25 DeFiLlama Perps snapshot. Their integrations use public market data for the calculator, candle scans, manually entered holdings and journal prices. They do not import wallet histories or place orders. Live connectivity to those four APIs was not verified during release testing.
+
+Potential Position signals now support optional Dynamic Oscillator and Price selections, with a single percentage per chosen projection or retracement.
 
 ## Calculator and risk
 
