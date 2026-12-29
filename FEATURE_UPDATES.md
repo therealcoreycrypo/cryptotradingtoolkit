@@ -1,4 +1,14 @@
-# Feature coverage — v0.0.8
+# Feature coverage — Windows v0.0.9 and ARM64 Review 14
+
+## Trading profile and performance reports
+
+Open **Trading Journal → Trading profile**. Choose 30, 90 or 365 days, or all available history. The profile combines local accounts. Each score requires five eligible observations. Current risk limits apply retrospectively to saved plans. Fee efficiency compares fees with absolute realized P&L. These scores describe the available records and do not predict performance.
+
+In Activity, use **Strategy Tags** for Exit as planned and Followed strategy. Use **Mistake Tags** for Early exit, Late exit, Unplanned exit or Off strategy. Conflicting and missing verdicts are skipped. Local LM Studio can select explanations from verified statements when journal access is enabled. The app calculates the scores independently.
+
+A share card requires evidence in all three groups. Its overall score averages the scored categories equally. The PNG shows scores, coverage and branding. It excludes wallet addresses, balances, dollar amounts and journal notes. Downloading does not publish anything.
+
+Use **Trading Journal → Performance reports** to compare completed calendar periods and export a public summary. Check coverage before interpreting changes. Plans may never have been executed.
 
 ## Cost comparisons and market data
 
